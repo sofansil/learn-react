@@ -11,3 +11,27 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.game-card {
+  border: 1px solid #000000;
+  margin: 8px;
+  padding: 12px 24px;
+  background-color: #aafeff;
+  width: 300px;
+}
+
+.greeting {
+  border: 1px solid #000000;
+  margin: 8px;
+  padding: 12px 24px;
+  background-color: #aafeff;
+  width: 300px;
+}
+
+.Counter {
+  border: 1px solid #000000;
+  margin: 8px;
+  padding: 12px 24px;
+  background-color: #aafeff;
+  width: 300px;
+}
