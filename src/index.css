@@ -35,3 +35,16 @@ code {
   background-color: #aafeff;
   width: 300px;
 }
+
+.tier-gold {
+  background-color: gold;
+}
+.tier-silver {
+  background-color: silver;
+}
+.tier-diamond {
+  background-color: deepskyblue;
+}
+.tier-challenger {
+  background-color: gold;
+}

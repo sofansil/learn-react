@@ -12,15 +12,6 @@ const Counter = () => {
 
   const handleDecrease = () => {
     setNum(num > 0 ? num - 1 : num);
-
-    // setNum((prevNum) => {
-    //   const newNum = prevNum - 1;
-    //   if (newNum < 0) {
-    //     return 0;
-    //   }
-    //   return newNum;
-    // });
-    // console.log("🚀 ~ num:", num);
   };
 
   // useEffect: state의 변경이 일어마면 실행할 로직의 정의
@@ -30,7 +21,7 @@ const Counter = () => {
 
   // view
   return (
-    <div style={{ textAlign: "center" }}>
+    <div className="Counter" style={{ textAlign: "center" }}>
       <h1> {num} </h1>
       <div className="button-area">
         <button type="button" onClick={handleIncrease}>
